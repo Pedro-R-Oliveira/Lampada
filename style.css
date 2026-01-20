@@ -1,0 +1,18 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+    gap: 15px;
+}
+
+#botao_ligar {
+    width: 80px;
+    cursor: pointer;
+}
+
+#botao_desligar {
+    width: 80px;
+    cursor: pointer;
+}
